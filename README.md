@@ -233,6 +233,19 @@ that fails or finds nothing isn't counted. See
 
 ## License
 
-The files in this repository are MIT licensed; see [LICENSE](LICENSE). The
-Paper Nexus service and its data are covered by its
-[terms](https://papernex.us/terms).
+The files in this repository are MIT licensed; see [LICENSE](LICENSE). Use of
+the Paper Nexus service is covered by its [terms](https://papernex.us/terms).
+
+### Data
+
+Tool results are built from two open sources:
+
+- [OpenAlex](https://openalex.org), released under
+  [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+- The [Semantic Scholar Academic Graph](https://www.semanticscholar.org/product/api).
+  Results contain information from the Semantic Scholar Academic Graph, which
+  is made available under the
+  [ODC Attribution License](https://opendatacommons.org/licenses/by/1-0/).
+  If you publish work that uses it, please cite Kinney et al.,
+  [The Semantic Scholar Open Data Platform](https://arxiv.org/abs/2301.10140)
+  (2023).
