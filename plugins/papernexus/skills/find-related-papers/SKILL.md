@@ -70,7 +70,7 @@ builds on, including ones that use different words for the same idea.
    filter. To say how a set of papers connect, such as the recommendations
    or a reading list, call `get_citation_edges` with them (2 to 100, one
    lookup each): it returns which of them cite which, in one call.
-4. **Answer with links.** Every paper in a result has a papernex.us `url`; give
+4. **Answer with links.** Every paper in a result has a Paper Nexus `url`; give
    it beside each paper you mention, and give `graph_url` so the user can open
    the whole graph in Paper Nexus and explore it visually. Some apps also
    draw the result as a graph card in the conversation; you can't tell whether

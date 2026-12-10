@@ -46,7 +46,7 @@ and to proofread a manuscript's list.
 5. **Report, worst first.** Lead with the `summary` counts, then the
    conflicts, then the references not found, then those found with
    differences, each with the reference as given, what differs, and the
-   paper's papernex.us `url`. List the references that are fine by count, not
+   paper's Paper Nexus `url`. List the references that are fine by count, not
    one by one, unless the user asks. Keep the user's numbering or citation
    keys so they can find each one.
 6. **Offer the fix, don't apply it unasked.** For a reference with

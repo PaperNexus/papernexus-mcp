@@ -58,7 +58,7 @@ work.
    each is about.
 7. **Answer by theme.** For each theme: the origins you used, then the
    missing candidates with year, a line on why each is there (which of their
-   papers it is tied to, from the evidence), and its papernex.us `url`. Give
+   papers it is tied to, from the evidence), and its Paper Nexus `url`. Give
    each call's `graph_url` so the user can explore the neighbourhood. Say
    which themes you didn't cover.
 
